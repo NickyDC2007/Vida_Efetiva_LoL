@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vida Efetivada</title>
+  <meta name="description" content="Divide o ouro entre Vida e Armadura para maximizar a vida efetiva no League of Legends.">
+  <meta name="theme-color" content="#030c0d">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-conteudo">
+      <button type="button" class="botao-explicacao" id="abrir-explicacao" aria-haspopup="dialog">
+        <span class="icone-losango" aria-hidden="true"></span>Como a solução foi escolhida
+      </button>
+      <img class="logo" src="img/logo.png" alt="" width="80" height="84">
+      <div class="titulo">
+        <span class="sobretitulo">Calculadora de defesa</span>
+        <h1>Vida Efetivada</h1>
+      </div>
+      <span class="selo" id="selo-patch">carregando patch…</span>
+    </div>
+  </header>
+
+  <!-- ============================ MODOS DE USO ============================ -->
+  <nav class="modos" role="tablist" aria-label="Modos de uso">
+    <button type="button" role="tab" class="modo" data-modo="ouro" aria-selected="true">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="6.5"/><path d="M16 12.5v7"/></svg>
+      <span><b>Ouro geral</b><small>Tenho X de ouro: como gastar em defesa?</small></span>
+    </button>
+    <button type="button" role="tab" class="modo" data-modo="time" aria-selected="false">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 6l14 14M26 6L12 20M9 23l-3 3M23 23l3 3M17 17l6 6M15 17l-6 6"/></svg>
+      <span><b>Contra o time inimigo</b><small>Escolha os 5 inimigos e veja a defesa certa</small></span>
+    </button>
+    <button type="button" role="tab" class="modo" data-modo="itens" aria-selected="false">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5v22M8 27h16M6 10h20M10 10l-4 8h8zM22 10l-4 8h8z"/></svg>
+      <span><b>Comparar itens</b><small>Qual item da loja rende mais para você?</small></span>
+    </button>
+    <button type="button" role="tab" class="modo" data-modo="livre" aria-selected="false">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 9h20M6 16h20M6 23h20"/><rect x="10" y="6.5" width="4" height="5"/><rect x="18" y="13.5" width="4" height="5"/><rect x="8" y="20.5" width="4" height="5"/></svg>
+      <span><b>Modo livre</b><small>Vida e armadura digitadas à mão</small></span>
+    </button>
+  </nav>
+
+  <main class="grade">
+    <!-- ============================ FORMULÁRIO ============================ -->
+    <form class="card formulario" id="form" autocomplete="off" onsubmit="return false">
+
+      <fieldset data-modos="ouro time livre">
+        <legend><span class="etapa"></span>Ouro disponível</legend>
+        <div class="campo-ouro">
+          <svg class="moeda" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5"/></svg>
+          <input type="number" id="G" min="0" max="30000" step="50" value="3000" aria-label="Orçamento de ouro (G)">
+          <span class="limite-ouro">máx. 30.000</span>
+        </div>
+        <input type="range" id="G-faixa" min="0" max="30000" step="100" value="3000" aria-label="Orçamento (faixa)">
+      </fieldset>
+
+      <fieldset data-modos="ouro time itens">
+        <legend><span class="etapa"></span>Seu campeão</legend>
+        <div class="ficha">
+          <button type="button" class="ficha-topo" id="trocar-campeao" aria-label="Trocar campeão">
+            <span class="moldura-retrato">
+              <img class="retrato" id="retrato" alt="" width="72" height="72">
+              <span class="nivel-selo" id="nivel-selo" aria-hidden="true">11</span>
+            </span>
+            <span class="cartao-texto"><b id="nome-campeao">—</b><small id="titulo-campeao"></small><span class="classes" id="classes-campeao"></span></span>
+            <span class="trocar">Trocar</span>
+          </button>
+          <div class="ficha-status" id="status-base" aria-live="polite"></div>
+          <div class="ficha-nivel">
+            <label>Nível
+              <span class="linha"><input type="range" id="nivel" min="1" max="18" value="11"><output id="nivel-saida" for="nivel">11</output></span>
+            </label>
+            <details>
+              <summary>Itens que você já comprou</summary>
+              <div class="tres">
+                <label>Vida <input type="number" id="vida-extra" min="0" step="10" value="0"></label>
+                <label>Armadura <input type="number" id="armadura-extra" min="0" step="1" value="0"></label>
+                <label>Resist. mágica <input type="number" id="rm-extra" min="0" step="1" value="0"></label>
+              </div>
+            </details>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset data-modos="livre">
+        <legend><span class="etapa"></span>Seus status agora</legend>
+        <div class="tres">
+          <label>Vida <input type="number" id="H0" min="1" step="10" value="1500"></label>
+          <label>Armadura <input type="number" id="A0" min="0" step="1" value="100"></label>
+          <label>Resist. mágica <input type="number" id="MR" min="0" step="1" value="50"></label>
+        </div>
+      </fieldset>
+
+      <fieldset data-modos="time">
+        <legend><span class="etapa"></span>Time inimigo</legend>
+        <div class="slots" id="slots"></div>
+        <div class="barra" id="barra-time" aria-hidden="true"><span class="fisico"></span><span class="magico"></span><span class="verdadeiro"></span></div>
+        <div class="legenda num" id="legenda-time"></div>
+        <p class="mini mudo" style="margin:0">Tipo de dano estimado pelas notas de ataque e magia de cada campeão no Data Dragon.</p>
+      </fieldset>
+
+      <fieldset data-modos="ouro itens livre">
+        <legend><span class="etapa"></span>Dano do time inimigo</legend>
+        <label>Físico (%)
+          <span class="linha"><input type="range" id="p-fisico" min="0" max="100" value="80"><output id="saida-fisico">80</output></span>
+        </label>
+        <label>Verdadeiro (%)
+          <span class="linha"><input type="range" id="p-verdadeiro" min="0" max="20" value="5"><output id="saida-verdadeiro">5</output></span>
+        </label>
+        <div class="barra" id="barra-dano" aria-hidden="true"><span class="fisico"></span><span class="magico"></span><span class="verdadeiro"></span></div>
+        <div class="legenda num" id="legenda-dano"></div>
+      </fieldset>
+
+      <fieldset data-modos="itens">
+        <legend><span class="etapa"></span>Itens para comparar</legend>
+        <div class="presets">
+          <button type="button" data-itens="1028,1029,1033,1011,1031,1057">Componentes</button>
+          <button type="button" data-itens="3075,3143,3068,2502,3083,3084">Itens de tanque</button>
+          <button type="button" data-itens="">Limpar</button>
+        </div>
+        <input id="busca-item" placeholder="Buscar item…" aria-label="Buscar item">
+        <div class="grade-itens" id="grade-itens"></div>
+        <p class="mini mudo" id="contagem-itens" style="margin:0"></p>
+      </fieldset>
+
+      <div class="aviso" id="aviso" role="alert"></div>
+
+      <fieldset data-modos="ouro time livre">
+        <legend><span class="etapa"></span>Salvar cenário</legend>
+        <span class="linha">
+          <input id="nome-cenario" maxlength="80" placeholder="Ex.: luta do dragão" aria-label="Nome do cenário">
+          <button type="button" class="primario" id="salvar" style="flex:0 0 auto">Salvar</button>
+        </span>
+        <div class="mensagem" id="msg-salvar" aria-live="polite"></div>
+      </fieldset>
+    </form>
+
+    <!-- ============================== RESULTADOS ============================== -->
+    <div class="resultados">
+      <!-- modos ouro / time / livre -->
+      <section class="card recomendacao" data-modos="ouro time livre" aria-live="polite">
+        <h2>Sua compra ideal</h2>
+        <p class="manchete" id="manchete">Calculando…</p>
+        <div class="barra grande" id="barra-ouro" aria-hidden="true"><span class="vida"></span><span class="armadura"></span></div>
+        <div class="legenda num" id="legenda-ouro" style="margin-top:8px"></div>
+        <div class="kpis" id="kpis"></div>
+        <ul class="notas" id="notas"></ul>
+      </section>
+
+      <section class="card" data-modos="ouro time livre">
+        <h2>Melhor build com itens da loja</h2>
+        <p class="subtitulo" id="build-sub">Combinação de itens reais que cabe no seu ouro e dá a maior vida efetiva.</p>
+        <div id="build"></div>
+      </section>
+
+      <section class="card" data-modos="ouro time livre">
+        <h2>Vida efetiva em cada divisão</h2>
+        <p class="subtitulo">Cada ponto da curva é um jeito de dividir o ouro. O losango dourado marca o topo, a melhor divisão.</p>
+        <div class="grafico" id="grafico-f"></div>
+        <details class="mini"><summary>Ver os números</summary><div class="tabela-rolagem" id="dados-f"></div></details>
+      </section>
+
+      <section class="card" data-modos="ouro time livre">
+        <h2>Contra a compra no automático</h2>
+        <p class="subtitulo">A mesma quantidade de ouro, dividida de outras formas.</p>
+        <div class="tabela-rolagem" id="comparacao"></div>
+      </section>
+
+      <section class="card" data-modos="ouro time livre">
+        <h2>E se o time inimigo mudar?</h2>
+        <p class="subtitulo">Quanto ouro iria para Vida conforme muda a parte do dano que é física. O restante mantém a proporção entre mágico e verdadeiro.</p>
+        <div class="grafico" id="grafico-sens"></div>
+        <details class="mini"><summary>Ver os números</summary><div class="tabela-rolagem" id="dados-sens"></div></details>
+      </section>
+
+      <!-- modo itens -->
+      <section class="card recomendacao" data-modos="itens" aria-live="polite">
+        <h2>Ranking dos itens</h2>
+        <p class="manchete" id="manchete-itens">Escolha itens para comparar.</p>
+        <ul class="notas" id="notas-itens"></ul>
+      </section>
+      <section class="card" data-modos="itens">
+        <h2>Vida efetiva ganha a cada 1.000 de ouro</h2>
+        <p class="subtitulo">Cada item comprado sozinho, com o seu campeão e contra o dano escolhido.</p>
+        <div class="tabela-rolagem" id="ranking"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ============================== CENÁRIOS ============================== -->
+  <section class="card cenarios">
+    <div class="cabecalho-card">
+      <h2>Cenários salvos</h2>
+      <div class="acoes">
+        <a class="botao" href="/api/scenarios/export?formato=json" download>Exportar JSON</a>
+        <a class="botao" href="/api/scenarios/export?formato=csv" download>Exportar CSV</a>
+        <label class="botao">Importar
+          <input type="file" id="importar" accept=".json,.csv">
+        </label>
+      </div>
+    </div>
+    <div class="mensagem" id="msg-cenarios" aria-live="polite"></div>
+    <div class="tabela-rolagem" id="tabela-cenarios"></div>
+  </section>
+
+  <footer>
+    Vida efetiva mista (LoL Wiki) maximizada com derivadas no SymPy · Dados do Data Dragon ·
+    <a href="/docs">Documentação da API</a><br>
+    Projeto acadêmico sem vínculo com a Riot Games. League of Legends, seu logo e as imagens de campeões e itens são marcas da Riot Games, Inc.
+  </footer>
+
+  <!-- =================== painel lateral: como a solução foi escolhida =================== -->
+  <dialog class="gaveta" id="gaveta" aria-labelledby="titulo-gaveta">
+    <div class="gaveta-topo">
+      <h2 id="titulo-gaveta">Como a solução foi escolhida</h2>
+      <button type="button" class="fechar" data-fechar aria-label="Fechar">✕</button>
+    </div>
+    <div class="gaveta-corpo">
+      <ol class="passos" id="passos"></ol>
+      <details class="mini" id="bloco-formulas" style="margin-top:18px">
+        <summary>Fórmulas gerais calculadas pelo SymPy (caso só físico)</summary>
+        <div id="formulas-gerais"></div>
+      </details>
+    </div>
+  </dialog>
+
+  <!-- descrição completa do item ao passar o mouse -->
+  <div class="dica-item" id="dica-item" role="tooltip" hidden></div>
+
+  <!-- ============================ seletor de campeão ============================ -->
+  <dialog class="seletor" id="seletor" aria-labelledby="titulo-seletor">
+    <div class="gaveta-topo">
+      <h2 id="titulo-seletor">Escolha o campeão</h2>
+      <button type="button" class="fechar" data-fechar aria-label="Fechar">✕</button>
+    </div>
+    <div class="seletor-filtros">
+      <input id="busca-campeao" placeholder="Buscar campeão…" aria-label="Buscar campeão">
+      <div class="chips" id="chips-classe"></div>
+    </div>
+    <div class="grade-campeoes" id="grade-campeoes"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,174 @@
+id,nome,titulo,classes,hp,hp_por_nivel,armadura,armadura_por_nivel,resist_magica,resist_magica_por_nivel,ataque,magia,defesa
+Aatrox,Aatrox,a Espada Darkin,Fighter,650,114,38,4.8,32,2.05,8,3,4
+Ahri,Ahri,a Raposa de Nove Caudas,Mage|Assassin,590,104,21,4.2,30,1.3,3,8,4
+Akali,Akali,a Assassina Renegada,Assassin,600,119,23,4.7,37,2.05,5,8,3
+Akshan,Akshan,o Sentinela Rebelde,Marksman|Assassin,610,107,26,4.7,33,1.1,0,0,0
+Alistar,Alistar,o Minotauro,Tank|Support,685,120,40,4.7,32,2.05,6,5,9
+Ambessa,Ambessa,Matriarca da Guerra,Fighter|Assassin,630,110,35,4.9,32,2.05,9,0,2
+Amumu,Amumu,a Múmia Triste,Tank|Support,685,94,33,4,32,2.05,2,8,6
+Anivia,Anivia,a Criofênix,Mage,550,92,19,4.1,30,1.3,1,10,4
+Annie,Annie,a Criança Sombria,Mage|Support,560,96,23,4,30,1.3,2,10,3
+Aphelios,Aphelios,a Arma dos Devotos,Marksman,600,102,26,4.2,33,1.1,6,1,2
+Ashe,Ashe,a Arqueira do Gelo,Marksman|Support,610,101,26,4.6,33,1.1,7,2,3
+AurelionSol,Aurelion Sol,o Forjador de Estrelas,Mage,600,90,22,4,30,1.3,2,8,3
+Aurora,Aurora,a Bruxa Entre Mundos,Mage|Assassin,607,110,23,4.5,32,1.3,3,8,4
+Azir,Azir,o Imperador das Areias,Mage|Marksman,575,108,25,5,30,1.3,6,8,3
+Bard,Bardo,o Protetor Andarilho,Support|Mage,630,103,32,4.7,30,1.3,4,5,4
+Belveth,Bel'Veth,a Imperatriz do Vazio,Fighter,580,105,28,5,32,2.05,4,7,2
+Blitzcrank,Blitzcrank,o Grande Golem a Vapor,Tank|Support,600,109,37,4.7,32,2.05,4,5,8
+Brand,Brand,a Vingança Flamejante,Mage|Support,570,105,24,4.2,30,1.3,2,9,2
+Braum,Braum,o Coração de Freljord,Tank|Support,610,112,35,5,32,2.05,3,4,9
+Briar,Briar,a Fome Contida,Fighter|Assassin,625,95,30,4.5,32,2.05,9,3,5
+Caitlyn,Caitlyn,a Xerife de Piltover,Marksman,580,107,27,4.7,33,1.1,8,2,2
+Camille,Camille,a Sombra de Aço,Fighter|Assassin,650,99,35,4.5,32,2.05,8,3,6
+Cassiopeia,Cassiopeia,o Abraço da Serpente,Mage,610,98,18,4.7,32,1.3,2,9,3
+Chogath,Cho'Gath,o Terror do Vazio,Tank|Mage,644,94,38,4.5,32,2.05,3,7,7
+Corki,Corki,o Bombardeiro Ousado,Marksman|Mage,610,100,27,4.5,33,1.1,8,6,3
+Darius,Darius,a Mão de Noxus,Fighter|Tank,652,114,37,5.2,32,2.05,9,1,5
+Diana,Diana,o Escárnio da Lua,Fighter|Assassin,640,109,31,4.3,32,2.05,7,8,6
+DrMundo,Dr. Mundo,o Louco de Zaun,Tank|Fighter,640,103,32,4.5,29,2.3,5,6,7
+Draven,Draven,o Carrasco de Noxus,Marksman,675,104,29,4.5,33,1.1,9,1,3
+Ekko,Ekko,o Rapaz que Estilhaçou o Tempo,Assassin|Mage,655,99,32,4.2,32,2.05,5,7,3
+Elise,Elise,a Aranha Rainha,Assassin|Mage,620,109,30,4.5,30,1.3,6,7,5
+Evelynn,Evelynn,o Abraço da Agonia,Assassin|Mage,642,98,37,4.7,32,2.05,4,7,2
+Ezreal,Ezreal,o Explorador Pródigo,Marksman|Mage,600,102,24,4.2,33,1.1,7,6,2
+Fiddlesticks,Fiddlesticks,o Terror Ancestral,Mage|Support,650,106,34,4.7,30,1.3,2,9,3
+Fiora,Fiora,a Grande Duelista,Fighter|Assassin,620,105,33,4.7,32,2.05,10,2,4
+Fizz,Fizz,o Trapaceiro das Marés,Assassin|Fighter,640,106,26,4.6,32,2.05,6,7,4
+Galio,Galio,o Colosso,Tank|Mage,600,126,24,4.7,32,2.05,1,6,10
+Gangplank,Gangplank,o Terror dos Doze Mares,Fighter,630,114,31,4.7,32,2.05,7,4,6
+Garen,Garen,o Poder de Demacia,Fighter|Tank,690,98,38,4.2,32,1.55,7,1,7
+Gnar,Gnar,o Yordle Pré-Histórico,Fighter|Tank,540,79,32,3.7,30,1.3,6,5,5
+Gragas,Gragas,o Badernista,Fighter|Mage,640,115,38,5,32,2.05,4,6,7
+Graves,Graves,o Foragido,Marksman,625,106,33,4.6,33,1.1,8,3,5
+Gwen,Gwen,A Costureira Encantada,Fighter,620,115,39,4.9,32,2.05,7,5,4
+Hecarim,Hecarim,a Sombra da Guerra,Fighter|Tank,625,106,32,5.45,32,2.05,8,4,6
+Heimerdinger,Heimerdinger,o Inventor Idolatrado,Mage|Support,558,105,19,4.2,30,1.3,2,8,6
+Hwei,Hwei,o Visionário,Mage|Support,580,109,21,4.7,30,1.3,7,8,1
+Illaoi,Illaoi,a Sacerdotisa Cráquem,Fighter|Tank,656,115,35,5,32,2.05,8,3,6
+Irelia,Irelia,a Dançarina das Lâminas,Fighter|Assassin,630,115,36,4.7,30,2.05,7,5,4
+Ivern,Ivern,o Pai do Verde,Support|Mage,630,99,27,4.7,30,1.3,3,7,5
+Janna,Janna,a Fúria da Tormenta,Support|Mage,570,90,28,4.5,30,1.3,3,7,5
+JarvanIV,Jarvan IV,o Exemplo de Demacia,Fighter|Tank,640,104,36,4.6,32,2.05,6,3,8
+Jax,Jax,o Grão-Mestre das Armas,Fighter,650,103,36,4.2,32,2.05,7,7,5
+Jayce,Jayce,o Defensor do Amanhã,Fighter|Marksman,590,109,22,5,30,1.3,8,3,4
+Jhin,Jhin,o Virtuoso,Marksman|Mage,655,107,24,4.7,33,1.1,10,6,2
+Jinx,Jinx,o Gatilho Desenfreado,Marksman,610,105,26,4.2,33,1.1,9,4,2
+KSante,K'Sante,o Orgulho de Nazumah.,Tank|Fighter,625,120,36,5.2,30,2.1,8,7,8
+Kaisa,Kai'Sa,a Filha do Vazio,Marksman|Mage,640,102,25,4.2,33,1.1,8,3,5
+Kalista,Kalista,a Lança da Vingança,Marksman,560,114,24,5.2,33,1.1,8,4,2
+Karma,Karma,a Iluminada,Mage|Support,630,109,28,5,30,1.3,1,8,7
+Karthus,Karthus,a Voz Mortal,Mage,620,110,21,4.7,30,1.3,2,10,2
+Kassadin,Kassadin,o Andarilho do Vazio,Assassin|Mage,646,113,21,4,30,1.3,3,8,5
+Katarina,Katarina,a Lâmina Sinistra,Assassin|Mage,672,108,32,4.7,32,2.05,4,9,3
+Kayle,Kayle,a Justa,Marksman|Mage,670,92,26,4.2,22,1.3,6,7,6
+Kayn,Kayn,o Ceifador das Sombras,Fighter|Assassin,655,103,38,4.5,32,2.05,10,1,6
+Kennen,Kennen,o Coração da Tempestade,Mage,580,98,29,4.95,30,1.3,6,7,4
+Khazix,Kha'Zix,o Ceifador do Vazio,Assassin,643,99,32,4.2,32,2.05,9,3,4
+Kindred,Kindred,os Caçadores Eternos,Marksman,595,104,29,4.7,33,1.1,8,2,2
+Kled,Kled,o Cavaleiro Intratável,Fighter,410,84,35,5.2,28,2.05,8,2,2
+KogMaw,Kog'Maw,a Boca do Abismo,Marksman|Mage,635,99,24,4.45,33,1.1,8,5,2
+Leblanc,LeBlanc,a Farsante,Assassin|Mage,598,108,22,4.2,30,1.3,1,10,4
+LeeSin,Lee Sin,o Monge Cego,Fighter|Assassin,645,108,36,4.5,32,2.05,8,3,5
+Leona,Leona,a Alvorada Radiante,Tank|Support,646,101,43,4.8,32,2.05,4,3,8
+Lillia,Lillia,o Florir Receoso,Fighter|Mage,605,105,24,4.5,32,1.55,0,10,2
+Lissandra,Lissandra,a Bruxa Gélida,Mage,620,110,22,4.2,30,1.3,2,8,5
+Locke,Locke,o Exorcista das Cinzas,Assassin|Mage,620,109,32,4.2,32,2.05,6,2,4
+Lucian,Lucian,o Purificador,Marksman|Assassin,641,100,28,4.2,33,1.1,8,3,5
+Lulu,Lulu,a Fada Feiticeira,Support|Mage,565,92,26,4.6,30,1.3,4,7,5
+Lux,Lux,a Dama da Luz,Mage|Support,580,99,21,5.2,30,1.3,2,9,4
+Malphite,Malphite,o Fragmento do Monolito,Tank|Mage,665,104,40,4.95,28,2.05,5,7,9
+Malzahar,Malzahar,o Profeta do Vazio,Mage,580,101,18,4.7,30,1.3,2,9,2
+Maokai,Maokai,o Ente Sinistro,Tank|Support,665,109,35,5.2,32,2.05,3,6,8
+MasterYi,Master Yi,o Espadachim Wuju,Fighter|Assassin,640,105,33,5,32,2.05,10,2,4
+Mel,Mel,o Reflexo da Alma,Mage|Support,590,107,21,5.4,30,1.3,2,9,4
+Milio,Milio,A Chama Gentil,Support|Mage,560,88,26,4.6,30,1.3,2,8,4
+MissFortune,Miss Fortune,a Caçadora de Recompensas,Marksman|Mage,625,100,25,4,33,1.1,8,5,2
+Mordekaiser,Mordekaiser,o Revenã de Ferro,Fighter|Mage,645,104,37,4.2,32,2.05,4,7,6
+Morgana,Morgana,a Caída,Support|Mage,630,104,25,4.2,30,1.3,1,8,6
+Naafiri,Naafiri,Fera das Cem Mordidas,Assassin|Fighter,610,105,28,4.2,32,2.05,9,0,5
+Nami,Nami,a Conjuradora das Marés,Support|Mage,560,88,29,5.2,30,1.3,4,7,3
+Nasus,Nasus,o Curador das Areias,Fighter|Tank,650,104,34,4.7,32,2.05,7,6,5
+Nautilus,Nautilus,o Titã das Profundezas,Tank|Support,646,100,39,4.95,32,2.05,4,6,6
+Neeko,Neeko,a Camaleoa Curiosa,Mage|Support,610,104,21,5.2,30,1.3,1,9,1
+Nidalee,Nidalee,a Caçadora Bestial,Assassin|Mage,610,109,32,5,30,1.45,5,7,4
+Nilah,Nilah,a Alegria Irrestrita,Fighter|Assassin,570,101,27,4.2,32,2.05,8,4,4
+Nocturne,Nocturne,o Eterno Pesadelo,Fighter|Assassin,640,109,36,4.2,32,1.55,9,2,5
+Nunu,Nunu e Willump,o Garoto e seu Yeti,Tank|Mage,610,90,29,4.2,32,2.05,4,7,6
+Olaf,Olaf,o Berserker,Fighter|Tank,645,119,35,4.2,32,2.05,9,3,5
+Orianna,Orianna,a Donzela Mecânica,Mage|Support,565,110,20,4.2,26,1.3,4,9,3
+Ornn,Ornn,O Fogo sob a Montanha,Tank,660,109,33,5.2,32,2.05,5,3,9
+Pantheon,Pantheon,a Lança Indestrutível,Fighter|Assassin,650,109,40,4.95,28,2.05,9,3,4
+Poppy,Poppy,a Guardiã do Martelo,Tank|Fighter,610,110,35,5,32,2.05,6,2,7
+Pyke,Pyke,o Estripador das Águas Sangrentas,Support|Assassin,670,110,37,4.7,32,2.05,9,1,3
+Qiyana,Qiyana,a Imperatriz dos Elementos,Assassin,590,115,31,4.5,32,2.05,0,4,2
+Quinn,Quinn,as Asas de Demacia,Marksman|Assassin,565,107,28,4.7,33,1.1,9,2,4
+Rakan,Rakan,O Charmoso,Support,610,99,30,4.9,32,2.05,2,8,4
+Rammus,Rammus,o Tatu Blindado,Tank,645,100,35,4.5,32,2.05,4,5,10
+RekSai,Rek'Sai,a Escavadora do Vazio,Fighter|Tank,600,99,35,4.5,32,2.05,8,2,5
+Rell,Rell,a Dama de Ferro,Tank|Support,620,104,30,4,28,1.8,0,0,0
+Renata,Renata Glasc,a Baronesa da Química,Support|Mage,545,94,27,4.7,30,1.3,2,9,6
+Renekton,Renekton,o Carniceiro das Areias,Fighter|Tank,660,111,35,5.2,28,2.05,8,2,5
+Rengar,Rengar,o Acossador da Alcateia,Assassin|Fighter,590,104,34,4.2,32,2.05,7,2,4
+Riven,Riven,a Exilada,Fighter|Assassin,630,100,33,4.4,32,2.05,8,1,5
+Rumble,Rumble,a Ameaça Mecânica,Fighter|Mage,640,105,36,4.7,28,1.55,3,8,6
+Ryze,Ryze,o Mago Rúnico,Mage,620,124,22,4.7,32,1.3,2,10,2
+Samira,Samira,a Rosa do Deserto,Marksman|Assassin,630,108,26,4.7,33,1.1,8,3,5
+Sejuani,Sejuani,a Fúria do Norte,Tank,630,114,34,5.45,32,2.05,5,6,7
+Senna,Senna,A Redentora,Support|Marksman,530,89,25,4,33,1.1,7,6,2
+Seraphine,Seraphine,a Cantora Sonhadora,Support|Mage,570,95,26,4.2,30,1.3,0,0,0
+Sett,Sett,o Chefe,Fighter|Tank,670,114,33,4.7,28,2.05,8,1,5
+Shaco,Shaco,o Bufão Demoníaco,Assassin,630,99,30,4,32,2.05,8,6,4
+Shen,Shen,o Olho do Crepúsculo,Tank,610,99,34,4.2,32,2.05,3,3,9
+Shyvana,Shyvana,a Meio-Dragão,Fighter|Tank,625,95,35,4,32,2.05,8,3,6
+Singed,Singed,o Químico Louco,Tank|Mage,650,96,34,4.2,32,2.05,4,7,8
+Sion,Sion,o Colosso Morto-Vivo,Tank|Fighter,655,95,36,4.2,32,2.05,5,3,9
+Sivir,Sivir,a Mestra da Batalha,Marksman,600,104,30,4,33,1.1,9,1,3
+Skarner,Skarner,o Soberano Primordial,Tank|Fighter,630,110,33,4.5,32,2.05,7,5,8
+Smolder,Smolder,o Filhote Flamejante,Marksman|Mage,575,100,24,4,33,1.1,8,5,2
+Sona,Sona,a Mestra das Cordas,Support|Mage,550,91,26,4.2,30,1.3,5,8,2
+Soraka,Soraka,a Filha das Estrelas,Support|Mage,605,88,32,5,30,1.3,2,7,5
+Swain,Swain,o Grande General Noxiano,Mage|Support,595,99,23,4.7,34,1.55,2,9,6
+Sylas,Sylas,o Abjugado,Mage|Assassin,600,122,29,5.2,32,2.55,3,8,4
+Syndra,Syndra,a Soberana Sombria,Mage,583,100,25,4,30,1.3,2,9,3
+TahmKench,Tahm Kench,o Rei do Rio,Tank|Support,640,103,39,4.7,32,2.05,3,6,9
+Taliyah,Taliyah,a Tecelã de Pedras,Mage|Support,550,104,18,4.7,28,1.3,1,8,7
+Talon,Talon,a Sombra da Lâmina,Assassin,658,109,30,4.7,36,2.05,9,1,3
+Taric,Taric,o Escudo de Valoran,Support|Tank,645,99,40,4.3,28,2.05,4,5,8
+Teemo,Teemo,o Explorador Veloz,Marksman|Mage,615,104,24,4.5,30,1.3,5,7,3
+Thresh,Thresh,o Guardião das Correntes,Support|Tank,620,120,33,0,30,1.55,5,6,6
+Tristana,Tristana,a Artilheira Yordle,Marksman|Assassin,640,102,30,4,33,1.1,9,5,3
+Trundle,Trundle,o Rei dos Trolls,Fighter|Tank,650,110,37,4.5,32,2.05,7,2,6
+Tryndamere,Tryndamere,o Rei Bárbaro,Fighter|Assassin,696,108,33,4.8,32,2.05,10,2,5
+TwistedFate,Twisted Fate,o Mestre das Cartas,Mage|Marksman,604,108,24,4.35,30,1.3,6,6,2
+Twitch,Twitch,o Semeador da Peste,Marksman|Assassin,630,98,27,4,33,1.1,9,3,2
+Udyr,Udyr,o Andarilho Espiritual,Fighter|Tank,664,92,31,4.7,32,2.05,8,4,7
+Urgot,Urgot,o Encouraçado,Fighter|Tank,655,102,36,5,32,2.05,8,3,5
+Varus,Varus,a Flecha da Vingança,Marksman|Mage,600,105,24,4,33,1.1,7,4,3
+Vayne,Vayne,a Caçadora Noturna,Marksman|Assassin,580,98,23,4.6,33,1.1,10,1,1
+Veigar,Veigar,o Pequeno Mestre do Mal,Mage,580,108,18,5.2,32,1.3,2,10,2
+Velkoz,Vel'Koz,o Olho do Vazio,Mage|Support,590,102,22,4.7,30,1.3,2,10,2
+Vex,Vex,a Melancolista,Mage,590,104,23,4.45,28,1.3,0,0,0
+Vi,Vi,a Defensora de Piltover,Fighter|Assassin,655,105,30,4.7,32,2.05,8,3,5
+Viego,Viego,O Rei Destruído,Fighter|Assassin,630,109,34,4.6,32,2.05,6,2,4
+Viktor,Viktor,o Arauto do Arcano,Mage,600,105,23,4.4,30,1.3,2,10,4
+Vladimir,Vladimir,o Sanguinário Escarlate,Mage|Fighter,600,110,24,4.5,30,1.3,2,8,6
+Volibear,Volibear,a Tempestade Implacável,Fighter|Tank,650,104,35,5.2,32,2.05,7,4,7
+Warwick,Warwick,a Ira Desimpedida de Zaun,Fighter|Tank,620,99,33,4.4,32,2.05,9,3,5
+MonkeyKing,Wukong,o Macaco Rei,Fighter|Tank,610,99,31,4.7,28,2.05,8,2,5
+Xayah,Xayah,a Rebelde,Marksman,630,107,25,4.2,33,1.1,10,1,6
+Xerath,Xerath,o Mago Ascendente,Mage|Support,575,106,22,4.7,30,1.3,1,10,3
+XinZhao,Xin Zhao,o Senescal de Demacia,Fighter|Tank,620,106,35,4.4,32,2.05,8,3,6
+Yasuo,Yasuo,o Imperdoável,Fighter|Assassin,590,110,32,4.6,32,2.05,8,4,4
+Yone,Yone,o Inesquecido,Fighter|Assassin,620,105,33,4.6,32,2.05,8,4,4
+Yorick,Yorick,o Pastor de Almas,Fighter|Tank,650,114,36,4.5,32,2.05,6,4,6
+Yunara,Yunara,a Fé Inabalável,Marksman,590,110,25,4.4,33,1.1,9,0,2
+Yuumi,Yuumi,a Gata Mágica,Support|Mage,500,69,25,4.2,25,1.1,5,8,1
+Zaahen,Zaahen,O Indissociável,Fighter,640,114,36,5,32,2.05,8,1,6
+Zac,Zac,a Arma Secreta,Tank|Fighter,685,109,33,5.2,32,2.05,3,7,7
+Zed,Zed,o Mestre das Sombras,Assassin,654,99,32,4.7,29,2.05,9,1,2
+Zeri,Zeri,A Faísca de Zaun,Marksman,600,110,24,4.2,33,1.1,8,3,5
+Ziggs,Ziggs,o Especialista em Hexplosivos,Mage,606,106,21,4.7,30,1.3,2,9,4
+Zilean,Zilean,o Guardião do Tempo,Support|Mage,574,96,24,5,30,1.3,2,8,5
+Zoe,Zoe,o Aspecto do Crepúsculo,Mage,630,106,21,4.7,30,1.3,1,8,7
+Zyra,Zyra,a Ascensão dos Espinhos,Mage|Support,574,93,29,4.2,30,1.3,4,8,3

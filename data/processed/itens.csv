@@ -1,0 +1,97 @@
+categoria,id,nome,ouro_total,vida,armadura,resist_magica,eficiencia_defensiva_pct
+componente,1029,Couraça de Pano,300,0,15,0,100.0
+inicial,1082,Lacre Sombrio,350,50,0,0,38.1
+inicial,1056,Anel de Doran,400,90,0,0,60.0
+inicial,3877,Canção de Sangue,400,200,0,0,133.3
+inicial,3870,Criassonhos,400,200,0,0,133.3
+componente,1028,Cristal de Rubi,400,150,0,0,100.0
+inicial,3871,Invadomínio de Zaz'Zak,400,200,0,0,133.3
+componente,1033,Manto Anula-Magia,400,0,0,20,100.0
+inicial,3869,Oposição Celestial,400,200,0,0,133.3
+inicial,3876,Trenó do Solstício,400,200,0,0,133.3
+inicial,1120,Elmo de Doran,450,150,8,8,160.0
+inicial,1054,Escudo de Doran,450,110,0,0,65.2
+inicial,1055,Lâmina de Doran,450,80,0,0,47.4
+componente,3801,Braçadeira Cristalina,800,200,0,0,66.7
+componente,3076,Colete Espinhoso,800,0,30,0,75.0
+componente,1031,Cota de Malha,800,0,40,0,100.0
+componente,3066,Couraça Lunar Alada,800,200,0,0,66.7
+componente,3067,Gema Ardente,800,200,0,0,66.7
+componente,1057,Capa Negatron,850,0,0,45,105.9
+componente,6660,Brasa de Bami,900,150,0,0,44.4
+componente,3024,Broquel Glacial,900,0,25,0,55.6
+componente,1011,Cinto do Gigante,900,350,0,0,103.7
+inicial,2051,Berrante do Guardião,950,150,0,0,42.1
+inicial,3177,Lâmina do Guardião,950,150,0,0,42.1
+inicial,3184,Martelo do Guardião,950,150,0,0,42.1
+inicial,3112,Orbe do Guardião,950,150,0,0,42.1
+componente,3082,Carapaça do Vigia,1000,0,40,0,80.0
+componente,3044,Fago,1100,200,0,0,48.5
+componente,2019,Sigilo de Aço,1100,0,30,0,54.5
+componente,2021,Tunelizador,1150,250,0,0,58.0
+botas,3047,Botas Galvanizadas de Aço,1200,0,25,0,41.7
+botas,3174,Mobilização Blindada,1200,0,35,0,58.3
+componente,3211,Capuz do Espectro,1250,200,0,35,98.7
+botas,3173,Esmagadores Acorrentados,1250,0,0,25,40.0
+botas,3111,Passos de Mercúrio,1250,0,0,20,32.0
+componente,3140,Bandana de Mercúrio,1300,0,0,30,46.2
+componente,3803,Catalisador das Eras,1300,300,0,0,61.5
+componente,3155,Hexdrinker,1300,0,0,25,38.5
+componente,3147,Máscara Assustadora,1300,200,0,0,41.0
+completo,3041,Ladrão de Almas de Mejai,1500,100,0,0,17.8
+componente,2421,Armaguarda Despedaçada,1600,0,25,0,31.2
+componente,2420,Armaguarda da Caçadora,1600,0,25,0,31.2
+componente,4632,Barreira Verdejante,1600,0,0,25,31.2
+completo,3050,Convergência de Zeke,2200,300,25,25,81.8
+completo,6620,Ecos de Helia,2200,200,0,0,24.2
+completo,3190,Medalhão dos Solari de Ferro,2200,200,30,30,78.8
+completo,6617,Regenerador de Pedra Lunar,2200,200,0,0,24.2
+componente,2526,Tiara Sussurrante,2250,200,0,0,23.7
+completo,2524,Bandocanos,2300,200,20,20,58.0
+completo,3222,Bênção de Mikael,2300,250,0,0,29.0
+completo,3109,Juramento do Cavaleiro,2300,200,40,0,58.0
+completo,3119,Aproximação Invernal,2400,550,0,0,61.1
+completo,3075,Armadura de Espinhos,2450,150,75,0,77.6
+completo,3110,Coração Congelado,2500,0,75,0,60.0
+completo,6657,Bastão das Eras,2600,350,0,0,35.9
+completo,3116,Cetro de Cristal de Rylai,2600,400,0,0,41.0
+completo,2525,Couraça Protoplasmática,2600,600,0,0,61.5
+completo,3152,Explocinturão Hextec,2650,350,0,0,35.2
+completo,8020,Máscara Abissal,2650,350,0,45,69.2
+completo,3143,Presságio de Randuin,2700,350,75,0,90.1
+completo,3065,Semblante Espiritual,2700,400,0,50,76.5
+completo,2502,Desespero Eterno,2800,400,50,0,73.8
+completo,4401,Força da Natureza,2800,400,0,55,77.4
+completo,3091,Limite da Razão,2800,0,0,45,32.1
+completo,6664,Resplendor Vazio,2800,400,0,40,66.7
+completo,3068,Égide de Fogo Solar,2800,350,50,0,69.0
+completo,3165,Morellonomicon,2850,350,0,0,32.7
+completo,3742,Couraça do Defunto,2900,350,55,0,70.1
+completo,8010,Maldição Sanguinária,2900,400,0,0,36.8
+completo,6662,Manopla dos Glacinatas,2900,300,50,0,62.1
+completo,2504,Rookern Lamúrico,2900,400,0,80,92.0
+completo,3084,Coração de Aço,3000,900,0,0,80.0
+completo,3071,Cutelo Negro,3000,400,0,0,35.6
+completo,3073,Hexoplaca Experimental,3000,450,0,0,40.0
+completo,3814,Limiar da Noite,3000,250,0,0,22.2
+completo,3181,Quebracascos,3000,500,0,0,44.4
+completo,6609,Serrespada Quimiopunk,3000,450,0,0,40.0
+completo,6653,Tormento de Liandry,3000,300,0,0,26.7
+completo,3102,Véu da Banshee,3000,0,0,40,26.7
+completo,4629,Ímpeto Cósmico,3000,350,0,0,31.1
+completo,3083,Armadura de Warmog,3100,1000,0,0,86.0
+completo,2510,Aurora e Crepúsculo,3100,300,0,0,25.8
+completo,4633,Criafendas,3100,350,0,0,30.1
+completo,6610,Céu Dividido,3100,400,0,0,34.4
+completo,3161,Lança de Shojin,3100,450,0,0,38.7
+completo,3156,Mandíbula de Malmortius,3100,0,0,40,25.8
+completo,3026,Anjo Guardião,3200,0,45,0,28.1
+completo,3139,Cimitarra Mercurial,3200,0,0,35,21.9
+completo,6665,"Jak'Sho, o Inconstante",3200,350,45,45,85.4
+completo,3053,Sinal de Sterak,3200,400,0,0,33.3
+completo,3157,Ampulheta de Zhonya,3250,0,50,0,30.8
+completo,2501,Armadura Sangrenta do Suserano,3300,550,0,0,44.4
+completo,6333,Dança da Morte,3300,0,50,0,30.3
+completo,3748,Hidra Titânica,3300,600,0,0,48.5
+completo,6631,Quebrapassos,3300,450,0,0,36.4
+completo,3078,Força da Trindade,3333,333,0,0,26.6

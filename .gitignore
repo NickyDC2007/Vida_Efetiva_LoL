@@ -1,0 +1,19 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Segredos (chave da Riot API) - NUNCA commitar
+.env
+
+# Banco local e logs
+*.sqlite3
+*.db
+logs/
+
+# Front end
+node_modules/
+frontend/dist/
+data/raw/*/img/

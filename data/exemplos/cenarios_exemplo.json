@@ -1,0 +1,83 @@
+{
+  "descricao": "Cenários de exemplo da persona Girrotinho. Importe pela tela (Importar...) ou por POST /api/scenarios/import. Os resultados são recalculados na importação.",
+  "cenarios": [
+    {
+      "nome": "Girrotinho: Malphite nv. 11, time AD",
+      "campeao": "Malphite",
+      "nivel": 11,
+      "H0": 1577.6,
+      "A0": 83.44,
+      "MR": 45.99,
+      "G": 3000,
+      "p_f": 0.8,
+      "p_m": 0.15,
+      "p_v": 0.05,
+      "patch": "16.23.1"
+    },
+    {
+      "nome": "Girrotinho: Malphite nv. 11, time misto",
+      "campeao": "Malphite",
+      "nivel": 11,
+      "H0": 1577.6,
+      "A0": 83.44,
+      "MR": 45.99,
+      "G": 3000,
+      "p_f": 0.55,
+      "p_m": 0.4,
+      "p_v": 0.05,
+      "patch": "16.23.1"
+    },
+    {
+      "nome": "Girrotinho: Malphite nv. 11, time AP",
+      "campeao": "Malphite",
+      "nivel": 11,
+      "H0": 1577.6,
+      "A0": 83.44,
+      "MR": 45.99,
+      "G": 3000,
+      "p_f": 0.25,
+      "p_m": 0.7,
+      "p_v": 0.05,
+      "patch": "16.23.1"
+    },
+    {
+      "nome": "Girrotinho: Ornn nv. 16 com Warmog, time AD",
+      "campeao": "Ornn",
+      "nivel": 16,
+      "H0": 3237.78,
+      "A0": 108.27,
+      "MR": 61.67,
+      "G": 2500,
+      "p_f": 0.75,
+      "p_m": 0.2,
+      "p_v": 0.05,
+      "patch": "16.23.1"
+    },
+    {
+      "nome": "Girrotinho: Rammus nv. 9, só físico",
+      "campeao": "Rammus",
+      "nivel": 9,
+      "H0": 1319.0,
+      "A0": 65.33,
+      "MR": 45.82,
+      "G": 2000,
+      "p_f": 1.0,
+      "p_m": 0.0,
+      "p_v": 0.0,
+      "patch": "16.23.1"
+    },
+    {
+      "nome": "Exemplo do enunciado (equilibrado)",
+      "campeao": null,
+      "nivel": null,
+      "H0": 1500.0,
+      "A0": 100.0,
+      "MR": 50.0,
+      "G": 1000,
+      "p_f": 1.0,
+      "p_m": 0.0,
+      "p_v": 0.0,
+      "patch": "16.23.1"
+    }
+  ]
+}
