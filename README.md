@@ -5,9 +5,6 @@ para maximizar a **vida efetiva** de um campeão, considerando a composição de
 O ótimo é encontrado com derivadas (SymPy), classificado pelos testes da 1ª e 2ª derivada e explicado
 passo a passo na tela, na seção **"Como a solução foi escolhida"**.
 
-> **Analogia:** a vida é o tamanho do tanque de gasolina; a armadura é a economia do motor.
-> Os dois se multiplicam, por isso o melhor costuma ser equilibrar.
-
 ## Persona
 
 **Girottinho** joga de tanque na rota do topo no ranqueado. Compra itens defensivos "no automático" e morre
