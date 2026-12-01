@@ -10,7 +10,7 @@ passo a passo na tela, na seção **"Como a solução foi escolhida"**.
 
 ## Persona
 
-**Girrotinho** joga de tanque na rota do topo no ranqueado. Compra itens defensivos "no automático" e morre
+**Girottinho** joga de tanque na rota do topo no ranqueado. Compra itens defensivos "no automático" e morre
 nas lutas em equipe. Com o sistema, informa o campeão, o nível, o ouro disponível e o tipo de dano do
 time inimigo e recebe, em segundos, quanto ouro colocar em Vida e quanto em Armadura, com a justificativa.
 
